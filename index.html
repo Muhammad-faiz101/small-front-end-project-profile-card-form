@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Form</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+        <div id="interactivity_div_header">
+           <div>
+                 <button id="themeToggle">Dark / Light</button>
+           </div>
+           <div id="card_style_btn">
+                <button>Change card style</button>
+           </div>
+           <div id="img_anim_btn">
+                <button>Animate picture</button>
+           </div>
+        </div>
+ 
+        <div id="main">
+            <form action="">
+                <p>Profile Form Submission:</p>
+                <label for="">Name</label><br>
+                <input class="input_fields" type="text"><br>
+                <label for="">Email</label><br>
+                <input class="input_fields"  type="text"><br>
+                <label for="">Age</label><br>
+                <input  class="input_fields" type="number"><br>
+                <label for="">Profile picture URL</label><br>
+                <input class="input_fields"  type="url"><br>
+                <input  type="submit" value="Submit"><br>
+
+            </form>
+            <div id="profileCard">
+                <img id="img" src="" alt="">
+                <div class="card-data"><label for="">Name:</label><p id="name">Name</p></div>
+                <div class="card-data"><label>Age:</label><p id="age">Age</p></div>
+                <div class="card-data"><label for="">Email:</label><p id="email">Email</p></div>
+
+            </div>
+        </div>
+                
+
+     <script src="profileForm.js"></script>
+</body>
+</html>
